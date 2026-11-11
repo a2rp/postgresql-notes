@@ -23,6 +23,11 @@ The examples use PostgreSQL 18 and build on one small order-management database,
 15. [Node.js and PostgreSQL](chapters/15-nodejs-and-postgresql.md)
 16. [Capstone: order management database](chapters/16-capstone-order-management-database.md)
 
+## Quick reference
+
+- [All SQL and Node.js code samples](chapters/98-all-code-samples.md)
+- [Complete chapter review questions and answers](chapters/99-complete-q-and-a.md)
+
 ## How I use these notes
 
 I keep the chapters focused on the concepts I need most often. Each one explains the purpose of a feature, shows SQL that can be adapted to a real schema, and points out mistakes that are easy to make. The examples use named tables and consistent columns so I can follow how a relational design grows from a few rows into a working application database.
